@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1e90ff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+    }
+    button {
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #0d75d8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>This is a simple webpage template</p>
+  </header>
+
+  <main>
+    <h2>About Me</h2>
+    <p>Hello! I'm learning how to build websites.</p>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message" style="margin-top: 10px;"></p>
+  </main>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "Thanks for clicking the button!";
+    }
+  </script>
+
+</body>
+</html>
